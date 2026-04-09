@@ -5,12 +5,11 @@ Produces:
   - public/data/volume.json  (Million Units)
   - public/data/segmentation_analysis.json
 
-Top-level segment types (yellow in images):
-  By Product Type            -> 3-level (product type -> system -> item)
-  By Feeding Stage           -> flat (3 leaves)
-  By Ingredient Category     -> 2-level (category -> ingredient)
-  By Functional Enrichment Profile -> flat (6 leaves)
-  By Distribution Channel    -> flat (6 leaves)
+Top-level segment types:
+  By Product Type           -> 3-level (product type -> system -> item)
+  By Ingredient Category    -> flat
+  By Formulation Role       -> flat
+  By Distribution Channel   -> flat
 """
 
 import json
@@ -62,177 +61,292 @@ COUNTRY_CAGR = {
 }
 
 # ----- Hierarchical: By Product Type -> System -> Items -----
-# NOTE: System-level names must be unique per product type (the dashboard's
-# hierarchy is keyed by segment name, not full path), so each system label
-# is suffixed with its product-type short name.
+# System-level names must be unique per product type, so each system label
+# is suffixed with its product-type short tag.
 PRODUCT_TYPE_TREE = {
-    "Conventional Standard Infant Formula": {
-        "By Protein System (Conventional)": [
-            "Whey-dominant formula",
-            "Whey-casein blend formula",
-            "Casein-adjusted formula",
-            "Demineralised whey-based formula",
-        ],
-        "By Lipid System (Conventional)": [
-            "DHA-fortified formula",
-            "DHA + ARA fortified formula",
-            "Fish oil-derived DHA formula",
-            "Algal DHA formula",
-            "Algal DHA + fungal ARA formula",
-        ],
-        "By Functional Ingredient Enrichment (Conventional)": [
-            "Formula with probiotics",
-            "Formula with prebiotics",
-            "Formula with HMOs",
-            "Formula with synbiotics",
-            "Formula with combined functional ingredients",
-        ],
+    "Premature / Preterm Formula": {
+        "By Protein System (Premature)": {
+            "weight": 0.30,
+            "items": [
+                "Structured protein blends",
+                "High-digestibility protein systems",
+                "Protein fortification systems",
+                "Specialised whey-based protein systems",
+            ],
+        },
+        "By Lipid System (Premature)": {
+            "weight": 0.25,
+            "items": [
+                "DHA-fortified systems",
+                "DHA + ARA systems",
+                "MCT-containing lipid systems",
+                "OPO / structured lipid systems",
+                "Energy-dense lipid blends",
+            ],
+        },
+        "By Functional Ingredient Enrichment (Premature)": {
+            "weight": 0.25,
+            "items": [
+                "Formula ingredients with probiotics",
+                "Formula ingredients with postbiotics",
+                "Formula ingredients with synbiotics",
+                "Formula ingredients with HMOs",
+                "Formula ingredients with prebiotics",
+                "Formula ingredients with combined functional enrichment",
+            ],
+        },
+        "By Micronutrient System (Premature)": {
+            "weight": 0.20,
+            "items": [
+                "Vitamin-enriched blends",
+                "Mineral-enriched blends",
+                "Bone-support micronutrient systems",
+                "Trace element premixes",
+            ],
+        },
     },
-    "Organic / Clean-Label Standard Infant Formula": {
-        "By Protein System (Organic)": [
-            "Organic whey-based formula",
-            "Organic whey-casein blend formula",
-            "Organic demineralised whey-based formula",
-        ],
-        "By Lipid System (Organic)": [
-            "Organic DHA-fortified formula",
-            "Organic DHA + ARA fortified formula",
-            "Organic algal DHA formula",
-        ],
-        "By Functional Ingredient Enrichment (Organic)": [
-            "Organic formula with probiotics",
-            "Organic formula with prebiotics",
-            "Organic formula with HMOs",
-            "Organic formula with synbiotics",
-            "Organic formula with combined functional ingredients",
-        ],
+    "Hypoallergenic / Allergy Formula": {
+        "By Protein System (Hypoallergenic)": {
+            "weight": 0.35,
+            "items": [
+                "Extensively hydrolysed whey protein",
+                "Extensively hydrolysed casein protein",
+                "Amino acid-based blends",
+                "Elemental protein systems",
+                "Human milk protein analogue systems",
+            ],
+        },
+        "By Lipid System (Hypoallergenic)": {
+            "weight": 0.22,
+            "items": [
+                "DHA-fortified systems",
+                "DHA + ARA systems",
+                "Algal DHA systems",
+                "Fungal ARA systems",
+                "Tolerance-focused lipid blends",
+            ],
+        },
+        "By Functional Ingredient Enrichment (Hypoallergenic)": {
+            "weight": 0.23,
+            "items": [
+                "Formula ingredients with probiotics",
+                "Formula ingredients with postbiotics",
+                "Formula ingredients with synbiotics",
+                "Formula ingredients with HMOs",
+                "Formula ingredients with prebiotics",
+                "Formula ingredients with combined immune-support enrichment",
+            ],
+        },
+        "By Carbohydrate System (Hypoallergenic)": {
+            "weight": 0.20,
+            "items": [
+                "Lactose-free carbohydrate systems",
+                "Reduced-lactose systems",
+                "Alternative carbohydrate systems",
+            ],
+        },
     },
-    "Plant-Based Standard Infant Formula": {
-        "By Protein System (Plant-Based)": [
-            "Soy-based formula",
-            "Soy protein isolate-based formula",
-            "Rice-based formula",
-            "Other plant protein-based formula",
-        ],
-        "By Lipid System (Plant-Based)": [
-            "Plant-based formula with algal DHA",
-            "Plant-based formula with DHA + ARA alternatives",
-            "Vegan omega-fortified formula",
-        ],
-        "By Functional Ingredient Enrichment (Plant-Based)": [
-            "Plant-based formula with probiotics",
-            "Plant-based formula with prebiotics",
-            "Plant-based formula with HMOs",
-            "Plant-based formula with synbiotics",
-            "Plant-based formula with combined functional ingredients",
-        ],
+    "Metabolic Disorder Formula": {
+        "By Protein / Nitrogen System (Metabolic)": {
+            "weight": 0.35,
+            "items": [
+                "Amino acid-defined blends",
+                "Disorder-specific amino acid exclusion blends",
+                "Nitrogen-balanced metabolic systems",
+                "Human milk protein analogue systems",
+            ],
+        },
+        "By Lipid System (Metabolic)": {
+            "weight": 0.22,
+            "items": [
+                "Essential fatty acid blends",
+                "DHA-containing systems",
+                "DHA + ARA systems",
+                "Structured fat systems",
+            ],
+        },
+        "By Functional Ingredient Enrichment (Metabolic)": {
+            "weight": 0.20,
+            "items": [
+                "Formula ingredients with probiotics",
+                "Formula ingredients with postbiotics",
+                "Formula ingredients with synbiotics",
+                "Formula ingredients with HMOs",
+                "Formula ingredients with prebiotics",
+            ],
+        },
+        "By Micronutrient System (Metabolic)": {
+            "weight": 0.23,
+            "items": [
+                "Disorder-specific vitamin blends",
+                "Disorder-specific mineral blends",
+                "Clinical metabolic micronutrient systems",
+                "Trace nutrient premixes",
+            ],
+        },
     },
-    "Comfort / Partially Hydrolysed Standard Infant Formula": {
-        "By Protein System (Comfort)": [
-            "Partially hydrolysed whey protein formula",
-            "Partially hydrolysed whey-dominant blend formula",
-        ],
-        "By Lipid System (Comfort)": [
-            "Comfort formula with DHA",
-            "Comfort formula with DHA + ARA",
-            "Comfort formula with algal DHA",
-        ],
-        "By Functional Ingredient Enrichment (Comfort)": [
-            "Comfort formula with probiotics",
-            "Comfort formula with prebiotics",
-            "Comfort formula with HMOs",
-            "Comfort formula with synbiotics",
-            "Comfort formula with combined digestive-support ingredients",
-        ],
+    "GI Comfort / Anti-Reflux Formula": {
+        "By Protein System (GI Comfort)": {
+            "weight": 0.30,
+            "items": [
+                "Partially hydrolysed protein systems",
+                "Extensively hydrolysed protein systems",
+                "Easy-digest protein blends",
+                "GI tolerance-focused protein systems",
+            ],
+        },
+        "By Lipid System (GI Comfort)": {
+            "weight": 0.25,
+            "items": [
+                "DHA-fortified systems",
+                "DHA + ARA systems",
+                "MCT-containing lipid systems",
+                "OPO / structured lipid blends",
+                "Digestibility-focused fat systems",
+            ],
+        },
+        "By Functional Ingredient Enrichment (GI Comfort)": {
+            "weight": 0.23,
+            "items": [
+                "Formula ingredients with probiotics",
+                "Formula ingredients with postbiotics",
+                "Formula ingredients with synbiotics",
+                "Formula ingredients with HMOs",
+                "Formula ingredients with prebiotics",
+                "Combined digestive-health enrichment systems",
+            ],
+        },
+        "By Thickening / Carbohydrate System (GI Comfort)": {
+            "weight": 0.22,
+            "items": [
+                "Starch-based thickening systems",
+                "Rice starch-based systems",
+                "Gum-based thickening systems",
+                "Alternative carbohydrate support systems",
+            ],
+        },
+    },
+    "Post-Discharge / Transitional Formula": {
+        "By Protein System (Post-Discharge)": {
+            "weight": 0.30,
+            "items": [
+                "Transitional whey protein systems",
+                "Catch-up growth protein systems",
+                "High-digestibility protein systems",
+                "Structured protein blends",
+            ],
+        },
+        "By Lipid System (Post-Discharge)": {
+            "weight": 0.25,
+            "items": [
+                "DHA-fortified systems",
+                "DHA + ARA systems",
+                "MCT-containing systems",
+                "Structured growth-support lipid systems",
+            ],
+        },
+        "By Functional Ingredient Enrichment (Post-Discharge)": {
+            "weight": 0.23,
+            "items": [
+                "Formula ingredients with probiotics",
+                "Formula ingredients with postbiotics",
+                "Formula ingredients with synbiotics",
+                "Formula ingredients with HMOs",
+                "Formula ingredients with prebiotics",
+                "Combined recovery-support enrichment systems",
+            ],
+        },
+        "By Micronutrient System (Post-Discharge)": {
+            "weight": 0.22,
+            "items": [
+                "Growth-support vitamin blends",
+                "Mineral fortification blends",
+                "Bone and immune support systems",
+                "Transitional micronutrient premixes",
+            ],
+        },
+    },
+    "Lactose-Free Specialized Formula": {
+        "By Protein System (Lactose-Free)": {
+            "weight": 0.30,
+            "items": [
+                "Intact protein lactose-free systems",
+                "Hydrolysed protein lactose-free systems",
+                "Amino acid-based lactose-free systems",
+            ],
+        },
+        "By Lipid System (Lactose-Free)": {
+            "weight": 0.23,
+            "items": [
+                "DHA-fortified systems",
+                "DHA + ARA systems",
+                "Algal DHA systems",
+                "Digestibility-focused lipid blends",
+            ],
+        },
+        "By Functional Ingredient Enrichment (Lactose-Free)": {
+            "weight": 0.22,
+            "items": [
+                "Formula ingredients with probiotics",
+                "Formula ingredients with postbiotics",
+                "Formula ingredients with synbiotics",
+                "Formula ingredients with HMOs",
+                "Formula ingredients with prebiotics",
+            ],
+        },
+        "By Carbohydrate Replacement System (Lactose-Free)": {
+            "weight": 0.25,
+            "items": [
+                "Glucose polymer-based systems",
+                "Maltodextrin-based systems",
+                "Sucrose-containing systems",
+                "Other lactose-replacement carbohydrate systems",
+            ],
+        },
     },
 }
 
 # Top-level Product Type proportions (sum = 1.0)
 PRODUCT_TYPE_PROPS = {
-    "Conventional Standard Infant Formula": 0.46,
-    "Organic / Clean-Label Standard Infant Formula": 0.22,
-    "Plant-Based Standard Infant Formula": 0.14,
-    "Comfort / Partially Hydrolysed Standard Infant Formula": 0.18,
-}
-# Within a product type, split between the 3 systems (sum = 1.0)
-# Keyed by short prefix (everything before the " (" suffix).
-SYSTEM_SPLIT = {
-    "By Protein System": 0.40,
-    "By Lipid System": 0.30,
-    "By Functional Ingredient Enrichment": 0.30,
-}
-
-
-def system_base_name(name):
-    return name.split(" (")[0]
-
-# ----- Hierarchical: By Ingredient Category -> Ingredient -----
-INGREDIENT_TREE = {
-    "Proteins": [
-        "Whey protein",
-        "Whey protein isolate",
-        "Casein",
-        "Demineralised whey",
-        "Partially hydrolysed whey protein",
-        "Soy protein",
-        "Rice protein",
-        "Other plant proteins",
-    ],
-    "Lipids": [
-        "DHA",
-        "ARA",
-        "DHA + ARA blends",
-    ],
-    "Probiotics": [
-        "Bifidobacterium species",
-        "Lactobacillus species",
-        "Other probiotic species",
-    ],
-    "Prebiotics": [
-        "GOS",
-        "FOS",
-        "Inulin",
-        "GOS/FOS blends",
-        "Other prebiotic fibres",
-    ],
-    "HMOs": [
-        "2'FL",
-        "LnNT",
-        "2'FL + LnNT blends",
-        "Other single HMOs",
-        "Multi-HMO systems",
-    ],
-}
-INGREDIENT_CATEGORY_PROPS = {
-    "Proteins": 0.45,
-    "Lipids": 0.20,
-    "Probiotics": 0.10,
-    "Prebiotics": 0.12,
-    "HMOs": 0.13,
+    "Premature / Preterm Formula": 0.18,
+    "Hypoallergenic / Allergy Formula": 0.22,
+    "Metabolic Disorder Formula": 0.10,
+    "GI Comfort / Anti-Reflux Formula": 0.20,
+    "Post-Discharge / Transitional Formula": 0.15,
+    "Lactose-Free Specialized Formula": 0.15,
 }
 
 # ----- Flat segment types -----
 FLAT_SEGMENTS = {
-    "By Feeding Stage": [
-        "Stage 1 / First Infant Formula (0–6 months)",
-        "Stage 2 / Follow-On Formula (6–12 months)",
-        "Stage 3 / Toddler Formula / Growing-Up Milk (12–36 months)",
+    "By Ingredient Category": [
+        "Probiotics, Postbiotics, and Synbiotics",
+        "Human Milk Oligosaccharides (HMOs)",
+        "Lipids",
+        "Specialised Proteins",
+        "Prebiotics",
+        "Functional Lipids",
+        "Clinical-Grade Vitamins, Minerals, and Micronutrients",
     ],
-    "By Functional Enrichment Profile": [
-        "Core nutrition formula",
-        "Probiotic-enriched formula",
-        "Prebiotic-enriched formula",
-        "HMO-enriched formula",
-        "Synbiotic formula",
-        "Advanced functional formula",
+    "By Formulation Role": [
+        "Growth and Development Support",
+        "Digestive Health and GI Tolerance Support",
+        "Anti-Reflux Support",
+        "Allergy and Immune Support",
+        "Microbiome Support",
+        "Fat Absorption and Energy Support",
+        "Cognitive and Visual Development Support",
+        "Bone and Micronutrient Support",
+        "Metabolic Nutrition Support",
+        "Post-Discharge and Recovery Support",
+        "Lactose-Free Nutrition Support",
+        "Multi-Functional Clinical Support",
     ],
     "By Distribution Channel": [
-        "Hospital / Institutional",
-        "Pharmacy / Drug Store",
-        "Supermarket / Hypermarket",
-        "Specialty Baby Stores",
-        "E-Commerce / Online Retail",
-        "Direct-to-Consumer",
+        "Hospital Procurement",
+        "Clinic / Specialist Prescription",
+        "Retail Pharmacy",
+        "E-Commerce / Online Pharmacy",
+        "Direct-to-Patient Channel",
     ],
 }
 
@@ -250,14 +364,10 @@ FLAT_PROPS = {st: make_props(items, hash(st) & 0xFFFFFFFF) for st, items in FLAT
 SYSTEM_LEAF_PROPS = {}
 for pt, systems in PRODUCT_TYPE_TREE.items():
     SYSTEM_LEAF_PROPS[pt] = {}
-    for sys_name, items in systems.items():
-        SYSTEM_LEAF_PROPS[pt][sys_name] = make_props(items, hash(pt + sys_name) & 0xFFFFFFFF)
-
-# Ingredient category leaf proportions
-INGREDIENT_LEAF_PROPS = {
-    cat: make_props(items, hash("ingr-" + cat) & 0xFFFFFFFF)
-    for cat, items in INGREDIENT_TREE.items()
-}
+    for sys_name, sys_def in systems.items():
+        SYSTEM_LEAF_PROPS[pt][sys_name] = make_props(
+            sys_def["items"], hash(pt + sys_name) & 0xFFFFFFFF
+        )
 
 
 def project_series(value_2026, cagr):
@@ -290,24 +400,14 @@ def build_geo_segments(value_2026, cagr, decimals=1):
     for pt, sys_dict in PRODUCT_TYPE_TREE.items():
         pt_total = scale_series(total, PRODUCT_TYPE_PROPS[pt], decimals)
         sys_children = {}
-        for sys_name, items in sys_dict.items():
-            sys_total = scale_series(pt_total, SYSTEM_SPLIT[system_base_name(sys_name)], decimals)
+        for sys_name, sys_def in sys_dict.items():
+            sys_total = scale_series(pt_total, sys_def["weight"], decimals)
             leaves = {}
-            for item, p in zip(items, SYSTEM_LEAF_PROPS[pt][sys_name]):
+            for item, p in zip(sys_def["items"], SYSTEM_LEAF_PROPS[pt][sys_name]):
                 leaves[item] = scale_series(sys_total, p, decimals)
             sys_children[sys_name] = with_aggregated(sys_total, leaves)
         pt_block[pt] = with_aggregated(pt_total, sys_children)
     out["By Product Type"] = pt_block
-
-    # By Ingredient Category (2-level, with parent aggregations)
-    ing_block = {}
-    for cat, items in INGREDIENT_TREE.items():
-        cat_total = scale_series(total, INGREDIENT_CATEGORY_PROPS[cat], decimals)
-        leaves = {}
-        for item, p in zip(items, INGREDIENT_LEAF_PROPS[cat]):
-            leaves[item] = scale_series(cat_total, p, decimals)
-        ing_block[cat] = with_aggregated(cat_total, leaves)
-    out["By Ingredient Category"] = ing_block
 
     # Flat segments (no aggregation needed - leaves are level 1)
     for seg_type, items in FLAT_SEGMENTS.items():
@@ -355,7 +455,6 @@ def build_data(is_volume=False):
         # Add "By Country" sub-listing
         by_country = {}
         for c in countries:
-            # Use the aggregated totals on each product-type node
             year_totals = {y: 0.0 for y in YEARS}
             for pt_node in data[c]["By Product Type"].values():
                 for y in YEARS:
@@ -373,16 +472,10 @@ def build_segmentation_analysis():
     pt_node = {}
     for pt, sys_dict in PRODUCT_TYPE_TREE.items():
         sys_node = {}
-        for sys_name, items in sys_dict.items():
-            sys_node[sys_name] = {item: {} for item in items}
+        for sys_name, sys_def in sys_dict.items():
+            sys_node[sys_name] = {item: {} for item in sys_def["items"]}
         pt_node[pt] = sys_node
     analysis["Global"]["By Product Type"] = pt_node
-
-    # By Ingredient Category (2-level)
-    ing_node = {}
-    for cat, items in INGREDIENT_TREE.items():
-        ing_node[cat] = {item: {} for item in items}
-    analysis["Global"]["By Ingredient Category"] = ing_node
 
     # Flat segments
     for seg_type, items in FLAT_SEGMENTS.items():

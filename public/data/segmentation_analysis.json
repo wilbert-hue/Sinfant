@@ -1,142 +1,204 @@
 {
   "Global": {
     "By Product Type": {
-      "Conventional Standard Infant Formula": {
-        "By Protein System (Conventional)": {
-          "Whey-dominant formula": {},
-          "Whey-casein blend formula": {},
-          "Casein-adjusted formula": {},
-          "Demineralised whey-based formula": {}
+      "Premature / Preterm Formula": {
+        "By Protein System (Premature)": {
+          "Structured protein blends": {},
+          "High-digestibility protein systems": {},
+          "Protein fortification systems": {},
+          "Specialised whey-based protein systems": {}
         },
-        "By Lipid System (Conventional)": {
-          "DHA-fortified formula": {},
-          "DHA + ARA fortified formula": {},
-          "Fish oil-derived DHA formula": {},
-          "Algal DHA formula": {},
-          "Algal DHA + fungal ARA formula": {}
+        "By Lipid System (Premature)": {
+          "DHA-fortified systems": {},
+          "DHA + ARA systems": {},
+          "MCT-containing lipid systems": {},
+          "OPO / structured lipid systems": {},
+          "Energy-dense lipid blends": {}
         },
-        "By Functional Ingredient Enrichment (Conventional)": {
-          "Formula with probiotics": {},
-          "Formula with prebiotics": {},
-          "Formula with HMOs": {},
-          "Formula with synbiotics": {},
-          "Formula with combined functional ingredients": {}
+        "By Functional Ingredient Enrichment (Premature)": {
+          "Formula ingredients with probiotics": {},
+          "Formula ingredients with postbiotics": {},
+          "Formula ingredients with synbiotics": {},
+          "Formula ingredients with HMOs": {},
+          "Formula ingredients with prebiotics": {},
+          "Formula ingredients with combined functional enrichment": {}
+        },
+        "By Micronutrient System (Premature)": {
+          "Vitamin-enriched blends": {},
+          "Mineral-enriched blends": {},
+          "Bone-support micronutrient systems": {},
+          "Trace element premixes": {}
         }
       },
-      "Organic / Clean-Label Standard Infant Formula": {
-        "By Protein System (Organic)": {
-          "Organic whey-based formula": {},
-          "Organic whey-casein blend formula": {},
-          "Organic demineralised whey-based formula": {}
+      "Hypoallergenic / Allergy Formula": {
+        "By Protein System (Hypoallergenic)": {
+          "Extensively hydrolysed whey protein": {},
+          "Extensively hydrolysed casein protein": {},
+          "Amino acid-based blends": {},
+          "Elemental protein systems": {},
+          "Human milk protein analogue systems": {}
         },
-        "By Lipid System (Organic)": {
-          "Organic DHA-fortified formula": {},
-          "Organic DHA + ARA fortified formula": {},
-          "Organic algal DHA formula": {}
+        "By Lipid System (Hypoallergenic)": {
+          "DHA-fortified systems": {},
+          "DHA + ARA systems": {},
+          "Algal DHA systems": {},
+          "Fungal ARA systems": {},
+          "Tolerance-focused lipid blends": {}
         },
-        "By Functional Ingredient Enrichment (Organic)": {
-          "Organic formula with probiotics": {},
-          "Organic formula with prebiotics": {},
-          "Organic formula with HMOs": {},
-          "Organic formula with synbiotics": {},
-          "Organic formula with combined functional ingredients": {}
+        "By Functional Ingredient Enrichment (Hypoallergenic)": {
+          "Formula ingredients with probiotics": {},
+          "Formula ingredients with postbiotics": {},
+          "Formula ingredients with synbiotics": {},
+          "Formula ingredients with HMOs": {},
+          "Formula ingredients with prebiotics": {},
+          "Formula ingredients with combined immune-support enrichment": {}
+        },
+        "By Carbohydrate System (Hypoallergenic)": {
+          "Lactose-free carbohydrate systems": {},
+          "Reduced-lactose systems": {},
+          "Alternative carbohydrate systems": {}
         }
       },
-      "Plant-Based Standard Infant Formula": {
-        "By Protein System (Plant-Based)": {
-          "Soy-based formula": {},
-          "Soy protein isolate-based formula": {},
-          "Rice-based formula": {},
-          "Other plant protein-based formula": {}
+      "Metabolic Disorder Formula": {
+        "By Protein / Nitrogen System (Metabolic)": {
+          "Amino acid-defined blends": {},
+          "Disorder-specific amino acid exclusion blends": {},
+          "Nitrogen-balanced metabolic systems": {},
+          "Human milk protein analogue systems": {}
         },
-        "By Lipid System (Plant-Based)": {
-          "Plant-based formula with algal DHA": {},
-          "Plant-based formula with DHA + ARA alternatives": {},
-          "Vegan omega-fortified formula": {}
+        "By Lipid System (Metabolic)": {
+          "Essential fatty acid blends": {},
+          "DHA-containing systems": {},
+          "DHA + ARA systems": {},
+          "Structured fat systems": {}
         },
-        "By Functional Ingredient Enrichment (Plant-Based)": {
-          "Plant-based formula with probiotics": {},
-          "Plant-based formula with prebiotics": {},
-          "Plant-based formula with HMOs": {},
-          "Plant-based formula with synbiotics": {},
-          "Plant-based formula with combined functional ingredients": {}
+        "By Functional Ingredient Enrichment (Metabolic)": {
+          "Formula ingredients with probiotics": {},
+          "Formula ingredients with postbiotics": {},
+          "Formula ingredients with synbiotics": {},
+          "Formula ingredients with HMOs": {},
+          "Formula ingredients with prebiotics": {}
+        },
+        "By Micronutrient System (Metabolic)": {
+          "Disorder-specific vitamin blends": {},
+          "Disorder-specific mineral blends": {},
+          "Clinical metabolic micronutrient systems": {},
+          "Trace nutrient premixes": {}
         }
       },
-      "Comfort / Partially Hydrolysed Standard Infant Formula": {
-        "By Protein System (Comfort)": {
-          "Partially hydrolysed whey protein formula": {},
-          "Partially hydrolysed whey-dominant blend formula": {}
+      "GI Comfort / Anti-Reflux Formula": {
+        "By Protein System (GI Comfort)": {
+          "Partially hydrolysed protein systems": {},
+          "Extensively hydrolysed protein systems": {},
+          "Easy-digest protein blends": {},
+          "GI tolerance-focused protein systems": {}
         },
-        "By Lipid System (Comfort)": {
-          "Comfort formula with DHA": {},
-          "Comfort formula with DHA + ARA": {},
-          "Comfort formula with algal DHA": {}
+        "By Lipid System (GI Comfort)": {
+          "DHA-fortified systems": {},
+          "DHA + ARA systems": {},
+          "MCT-containing lipid systems": {},
+          "OPO / structured lipid blends": {},
+          "Digestibility-focused fat systems": {}
         },
-        "By Functional Ingredient Enrichment (Comfort)": {
-          "Comfort formula with probiotics": {},
-          "Comfort formula with prebiotics": {},
-          "Comfort formula with HMOs": {},
-          "Comfort formula with synbiotics": {},
-          "Comfort formula with combined digestive-support ingredients": {}
+        "By Functional Ingredient Enrichment (GI Comfort)": {
+          "Formula ingredients with probiotics": {},
+          "Formula ingredients with postbiotics": {},
+          "Formula ingredients with synbiotics": {},
+          "Formula ingredients with HMOs": {},
+          "Formula ingredients with prebiotics": {},
+          "Combined digestive-health enrichment systems": {}
+        },
+        "By Thickening / Carbohydrate System (GI Comfort)": {
+          "Starch-based thickening systems": {},
+          "Rice starch-based systems": {},
+          "Gum-based thickening systems": {},
+          "Alternative carbohydrate support systems": {}
+        }
+      },
+      "Post-Discharge / Transitional Formula": {
+        "By Protein System (Post-Discharge)": {
+          "Transitional whey protein systems": {},
+          "Catch-up growth protein systems": {},
+          "High-digestibility protein systems": {},
+          "Structured protein blends": {}
+        },
+        "By Lipid System (Post-Discharge)": {
+          "DHA-fortified systems": {},
+          "DHA + ARA systems": {},
+          "MCT-containing systems": {},
+          "Structured growth-support lipid systems": {}
+        },
+        "By Functional Ingredient Enrichment (Post-Discharge)": {
+          "Formula ingredients with probiotics": {},
+          "Formula ingredients with postbiotics": {},
+          "Formula ingredients with synbiotics": {},
+          "Formula ingredients with HMOs": {},
+          "Formula ingredients with prebiotics": {},
+          "Combined recovery-support enrichment systems": {}
+        },
+        "By Micronutrient System (Post-Discharge)": {
+          "Growth-support vitamin blends": {},
+          "Mineral fortification blends": {},
+          "Bone and immune support systems": {},
+          "Transitional micronutrient premixes": {}
+        }
+      },
+      "Lactose-Free Specialized Formula": {
+        "By Protein System (Lactose-Free)": {
+          "Intact protein lactose-free systems": {},
+          "Hydrolysed protein lactose-free systems": {},
+          "Amino acid-based lactose-free systems": {}
+        },
+        "By Lipid System (Lactose-Free)": {
+          "DHA-fortified systems": {},
+          "DHA + ARA systems": {},
+          "Algal DHA systems": {},
+          "Digestibility-focused lipid blends": {}
+        },
+        "By Functional Ingredient Enrichment (Lactose-Free)": {
+          "Formula ingredients with probiotics": {},
+          "Formula ingredients with postbiotics": {},
+          "Formula ingredients with synbiotics": {},
+          "Formula ingredients with HMOs": {},
+          "Formula ingredients with prebiotics": {}
+        },
+        "By Carbohydrate Replacement System (Lactose-Free)": {
+          "Glucose polymer-based systems": {},
+          "Maltodextrin-based systems": {},
+          "Sucrose-containing systems": {},
+          "Other lactose-replacement carbohydrate systems": {}
         }
       }
     },
     "By Ingredient Category": {
-      "Proteins": {
-        "Whey protein": {},
-        "Whey protein isolate": {},
-        "Casein": {},
-        "Demineralised whey": {},
-        "Partially hydrolysed whey protein": {},
-        "Soy protein": {},
-        "Rice protein": {},
-        "Other plant proteins": {}
-      },
-      "Lipids": {
-        "DHA": {},
-        "ARA": {},
-        "DHA + ARA blends": {}
-      },
-      "Probiotics": {
-        "Bifidobacterium species": {},
-        "Lactobacillus species": {},
-        "Other probiotic species": {}
-      },
-      "Prebiotics": {
-        "GOS": {},
-        "FOS": {},
-        "Inulin": {},
-        "GOS/FOS blends": {},
-        "Other prebiotic fibres": {}
-      },
-      "HMOs": {
-        "2'FL": {},
-        "LnNT": {},
-        "2'FL + LnNT blends": {},
-        "Other single HMOs": {},
-        "Multi-HMO systems": {}
-      }
+      "Probiotics, Postbiotics, and Synbiotics": {},
+      "Human Milk Oligosaccharides (HMOs)": {},
+      "Lipids": {},
+      "Specialised Proteins": {},
+      "Prebiotics": {},
+      "Functional Lipids": {},
+      "Clinical-Grade Vitamins, Minerals, and Micronutrients": {}
     },
-    "By Feeding Stage": {
-      "Stage 1 / First Infant Formula (0\u20136 months)": {},
-      "Stage 2 / Follow-On Formula (6\u201312 months)": {},
-      "Stage 3 / Toddler Formula / Growing-Up Milk (12\u201336 months)": {}
-    },
-    "By Functional Enrichment Profile": {
-      "Core nutrition formula": {},
-      "Probiotic-enriched formula": {},
-      "Prebiotic-enriched formula": {},
-      "HMO-enriched formula": {},
-      "Synbiotic formula": {},
-      "Advanced functional formula": {}
+    "By Formulation Role": {
+      "Growth and Development Support": {},
+      "Digestive Health and GI Tolerance Support": {},
+      "Anti-Reflux Support": {},
+      "Allergy and Immune Support": {},
+      "Microbiome Support": {},
+      "Fat Absorption and Energy Support": {},
+      "Cognitive and Visual Development Support": {},
+      "Bone and Micronutrient Support": {},
+      "Metabolic Nutrition Support": {},
+      "Post-Discharge and Recovery Support": {},
+      "Lactose-Free Nutrition Support": {},
+      "Multi-Functional Clinical Support": {}
     },
     "By Distribution Channel": {
-      "Hospital / Institutional": {},
-      "Pharmacy / Drug Store": {},
-      "Supermarket / Hypermarket": {},
-      "Specialty Baby Stores": {},
-      "E-Commerce / Online Retail": {},
-      "Direct-to-Consumer": {}
+      "Hospital Procurement": {},
+      "Clinic / Specialist Prescription": {},
+      "Retail Pharmacy": {},
+      "E-Commerce / Online Pharmacy": {},
+      "Direct-to-Patient Channel": {}
     },
     "By Region": {
       "North America": {
