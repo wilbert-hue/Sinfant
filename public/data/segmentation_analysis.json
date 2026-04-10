@@ -1,183 +1,500 @@
 {
   "Global": {
-    "By Product Type": {
+    "By Product Type X Feeding Stage X Ingredients": {
       "Premature / Preterm Formula": {
-        "By Protein System (Premature)": {
-          "Structured protein blends": {},
-          "High-digestibility protein systems": {},
-          "Protein fortification systems": {},
-          "Specialised whey-based protein systems": {}
+        "Stage 1": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "scGOS/lcFOS blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "MCT oil": {},
+            "DHA": {},
+            "ARA": {},
+            "Egg lipid": {},
+            "Fish oil": {},
+            "Evening primrose oil": {},
+            "Anhydrous milk fat": {},
+            "High-oleic sunflower oil": {},
+            "Rapeseed oil": {},
+            "Sunflower oil": {}
+          },
+          "Specialized Proteins": {
+            "Whey protein": {},
+            "Whey protein concentrate": {},
+            "Whey-predominant protein": {},
+            "Partially hydrolyzed protein": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Calcium": {},
+            "Phosphorus": {},
+            "Iron": {},
+            "Zinc": {},
+            "Selenium": {},
+            "Iodine": {},
+            "Folic acid": {},
+            "Vitamins A, C, D, E, K": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {},
+            "Nucleotides": {}
+          }
         },
-        "By Lipid System (Premature)": {
-          "DHA-fortified systems": {},
-          "DHA + ARA systems": {},
-          "MCT-containing lipid systems": {},
-          "OPO / structured lipid systems": {},
-          "Energy-dense lipid blends": {}
-        },
-        "By Functional Ingredient Enrichment (Premature)": {
-          "Formula ingredients with probiotics": {},
-          "Formula ingredients with postbiotics": {},
-          "Formula ingredients with synbiotics": {},
-          "Formula ingredients with HMOs": {},
-          "Formula ingredients with prebiotics": {},
-          "Formula ingredients with combined functional enrichment": {}
-        },
-        "By Micronutrient System (Premature)": {
-          "Vitamin-enriched blends": {},
-          "Mineral-enriched blends": {},
-          "Bone-support micronutrient systems": {},
-          "Trace element premixes": {}
-        }
-      },
-      "Hypoallergenic / Allergy Formula": {
-        "By Protein System (Hypoallergenic)": {
-          "Extensively hydrolysed whey protein": {},
-          "Extensively hydrolysed casein protein": {},
-          "Amino acid-based blends": {},
-          "Elemental protein systems": {},
-          "Human milk protein analogue systems": {}
-        },
-        "By Lipid System (Hypoallergenic)": {
-          "DHA-fortified systems": {},
-          "DHA + ARA systems": {},
-          "Algal DHA systems": {},
-          "Fungal ARA systems": {},
-          "Tolerance-focused lipid blends": {}
-        },
-        "By Functional Ingredient Enrichment (Hypoallergenic)": {
-          "Formula ingredients with probiotics": {},
-          "Formula ingredients with postbiotics": {},
-          "Formula ingredients with synbiotics": {},
-          "Formula ingredients with HMOs": {},
-          "Formula ingredients with prebiotics": {},
-          "Formula ingredients with combined immune-support enrichment": {}
-        },
-        "By Carbohydrate System (Hypoallergenic)": {
-          "Lactose-free carbohydrate systems": {},
-          "Reduced-lactose systems": {},
-          "Alternative carbohydrate systems": {}
-        }
-      },
-      "Metabolic Disorder Formula": {
-        "By Protein / Nitrogen System (Metabolic)": {
-          "Amino acid-defined blends": {},
-          "Disorder-specific amino acid exclusion blends": {},
-          "Nitrogen-balanced metabolic systems": {},
-          "Human milk protein analogue systems": {}
-        },
-        "By Lipid System (Metabolic)": {
-          "Essential fatty acid blends": {},
-          "DHA-containing systems": {},
-          "DHA + ARA systems": {},
-          "Structured fat systems": {}
-        },
-        "By Functional Ingredient Enrichment (Metabolic)": {
-          "Formula ingredients with probiotics": {},
-          "Formula ingredients with postbiotics": {},
-          "Formula ingredients with synbiotics": {},
-          "Formula ingredients with HMOs": {},
-          "Formula ingredients with prebiotics": {}
-        },
-        "By Micronutrient System (Metabolic)": {
-          "Disorder-specific vitamin blends": {},
-          "Disorder-specific mineral blends": {},
-          "Clinical metabolic micronutrient systems": {},
-          "Trace nutrient premixes": {}
-        }
-      },
-      "GI Comfort / Anti-Reflux Formula": {
-        "By Protein System (GI Comfort)": {
-          "Partially hydrolysed protein systems": {},
-          "Extensively hydrolysed protein systems": {},
-          "Easy-digest protein blends": {},
-          "GI tolerance-focused protein systems": {}
-        },
-        "By Lipid System (GI Comfort)": {
-          "DHA-fortified systems": {},
-          "DHA + ARA systems": {},
-          "MCT-containing lipid systems": {},
-          "OPO / structured lipid blends": {},
-          "Digestibility-focused fat systems": {}
-        },
-        "By Functional Ingredient Enrichment (GI Comfort)": {
-          "Formula ingredients with probiotics": {},
-          "Formula ingredients with postbiotics": {},
-          "Formula ingredients with synbiotics": {},
-          "Formula ingredients with HMOs": {},
-          "Formula ingredients with prebiotics": {},
-          "Combined digestive-health enrichment systems": {}
-        },
-        "By Thickening / Carbohydrate System (GI Comfort)": {
-          "Starch-based thickening systems": {},
-          "Rice starch-based systems": {},
-          "Gum-based thickening systems": {},
-          "Alternative carbohydrate support systems": {}
+        "Stage 2": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "scGOS/lcFOS blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "MCT oil": {},
+            "DHA": {},
+            "ARA": {},
+            "Egg lipid": {},
+            "Fish oil": {},
+            "Evening primrose oil": {},
+            "Anhydrous milk fat": {},
+            "High-oleic sunflower oil": {},
+            "Rapeseed oil": {},
+            "Sunflower oil": {}
+          },
+          "Specialized Proteins": {
+            "Whey protein": {},
+            "Whey protein concentrate": {},
+            "Whey-predominant protein": {},
+            "Partially hydrolyzed protein": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Calcium": {},
+            "Phosphorus": {},
+            "Iron": {},
+            "Zinc": {},
+            "Selenium": {},
+            "Iodine": {},
+            "Folic acid": {},
+            "Vitamins A, C, D, E, K": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {},
+            "Nucleotides": {}
+          }
         }
       },
       "Post-Discharge / Transitional Formula": {
-        "By Protein System (Post-Discharge)": {
-          "Transitional whey protein systems": {},
-          "Catch-up growth protein systems": {},
-          "High-digestibility protein systems": {},
-          "Structured protein blends": {}
+        "Stage 1": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "scGOS/lcFOS blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "MCT oil": {},
+            "DHA": {},
+            "ARA": {},
+            "Egg lipid": {},
+            "Fish oil": {},
+            "Coconut oil": {},
+            "High-oleic sunflower oil": {},
+            "Rapeseed oil": {},
+            "Sunflower oil": {},
+            "Lutein": {},
+            "Vitamin E": {}
+          },
+          "Specialized Proteins": {
+            "Whey protein": {},
+            "Whey protein concentrate": {},
+            "Milk protein / Protein-enriched recovery protein systems": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Calcium": {},
+            "Phosphorus": {},
+            "Iron": {},
+            "Zinc": {},
+            "Magnesium": {},
+            "Iodine": {},
+            "Vitamins A, D, E, K": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {},
+            "Nucleotides": {}
+          }
         },
-        "By Lipid System (Post-Discharge)": {
-          "DHA-fortified systems": {},
-          "DHA + ARA systems": {},
-          "MCT-containing systems": {},
-          "Structured growth-support lipid systems": {}
+        "Stage 2": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "scGOS/lcFOS blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "MCT oil": {},
+            "DHA": {},
+            "ARA": {},
+            "Egg lipid": {},
+            "Fish oil": {},
+            "Coconut oil": {},
+            "High-oleic sunflower oil": {},
+            "Rapeseed oil": {},
+            "Sunflower oil": {},
+            "Lutein": {},
+            "Vitamin E": {}
+          },
+          "Specialized Proteins": {
+            "Whey protein": {},
+            "Whey protein concentrate": {},
+            "Milk protein / Protein-enriched recovery protein systems": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Calcium": {},
+            "Phosphorus": {},
+            "Iron": {},
+            "Zinc": {},
+            "Magnesium": {},
+            "Iodine": {},
+            "Vitamins A, D, E, K": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {},
+            "Nucleotides": {}
+          }
+        }
+      },
+      "Hypoallergenic / Allergy Formula": {
+        "Stage 1": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "Lactobacillus rhamnosus GG (LGG)": {},
+            "Bifidobacterium breve M-16V": {},
+            "FOS": {},
+            "scGOS/lcFOS blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "DHA": {},
+            "ARA": {},
+            "MCT": {},
+            "High-oleic safflower oil": {},
+            "Soy oil": {}
+          },
+          "Specialized Proteins": {
+            "Extensively hydrolyzed casein": {},
+            "Extensively hydrolyzed whey": {},
+            "Free amino acid systems": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Iron": {},
+            "Calcium": {},
+            "Vitamin D": {},
+            "Vitamin A": {},
+            "Vitamin C": {},
+            "Choline": {},
+            "Taurine": {},
+            "Inositol": {},
+            "L-carnitine": {},
+            "Trace mineral premixes": {}
+          }
         },
-        "By Functional Ingredient Enrichment (Post-Discharge)": {
-          "Formula ingredients with probiotics": {},
-          "Formula ingredients with postbiotics": {},
-          "Formula ingredients with synbiotics": {},
-          "Formula ingredients with HMOs": {},
-          "Formula ingredients with prebiotics": {},
-          "Combined recovery-support enrichment systems": {}
+        "Stage 2": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "Lactobacillus rhamnosus GG (LGG)": {},
+            "Bifidobacterium breve M-16V": {},
+            "FOS": {},
+            "scGOS/lcFOS blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "DHA": {},
+            "ARA": {},
+            "MCT": {},
+            "High-oleic safflower oil": {},
+            "Soy oil": {}
+          },
+          "Specialized Proteins": {
+            "Extensively hydrolyzed casein": {},
+            "Extensively hydrolyzed whey": {},
+            "Free amino acid systems": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Iron": {},
+            "Calcium": {},
+            "Vitamin D": {},
+            "Vitamin A": {},
+            "Vitamin C": {},
+            "Choline": {},
+            "Taurine": {},
+            "Inositol": {},
+            "L-carnitine": {},
+            "Trace mineral premixes": {}
+          }
+        }
+      },
+      "Metabolic Disorder Formula": {
+        "Stage 1": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "Blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "High-oleic sunflower oil": {},
+            "Coconut oil": {},
+            "Rapeseed oil": {},
+            "Sunflower oil": {},
+            "DHA": {},
+            "ARA": {}
+          },
+          "Specialized Proteins": {
+            "Phenylalanine-free amino acid blends": {},
+            "Tyrosine-free amino acid blends": {},
+            "Isoleucine-free amino acid blends": {},
+            "Leucine-free amino acid blends": {},
+            "Valine-free amino acid blends": {},
+            "Lysine-free / low-tryptophan blends": {},
+            "BCAA-enriched amino acid systems": {},
+            "Free amino acid blends": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Vitamins premix": {},
+            "Mineral premix": {},
+            "Trace elements": {},
+            "Choline": {},
+            "Taurine": {},
+            "Inositol": {},
+            "L-carnitine": {}
+          }
         },
-        "By Micronutrient System (Post-Discharge)": {
-          "Growth-support vitamin blends": {},
-          "Mineral fortification blends": {},
-          "Bone and immune support systems": {},
-          "Transitional micronutrient premixes": {}
+        "Stage 2": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "Blends": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "High-oleic sunflower oil": {},
+            "Coconut oil": {},
+            "Rapeseed oil": {},
+            "Sunflower oil": {},
+            "DHA": {},
+            "ARA": {}
+          },
+          "Specialized Proteins": {
+            "Phenylalanine-free amino acid blends": {},
+            "Tyrosine-free amino acid blends": {},
+            "Isoleucine-free amino acid blends": {},
+            "Leucine-free amino acid blends": {},
+            "Valine-free amino acid blends": {},
+            "Lysine-free / low-tryptophan blends": {},
+            "BCAA-enriched amino acid systems": {},
+            "Free amino acid blends": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Vitamins premix": {},
+            "Mineral premix": {},
+            "Trace elements": {},
+            "Choline": {},
+            "Taurine": {},
+            "Inositol": {},
+            "L-carnitine": {}
+          }
+        }
+      },
+      "GI Comfort / Anti-Reflux Formula": {
+        "Stage 1": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "scGOS/lcFOS blends": {},
+            "FOS": {},
+            "Lactofidus-derived postbiotics": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "DHA": {},
+            "ARA": {},
+            "Beta-palmitate": {}
+          },
+          "Specialized Proteins": {
+            "Partially hydrolyzed whey protein": {},
+            "Easy-to-digest gentle protein": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Iron": {},
+            "Calcium": {},
+            "Vitamin D": {},
+            "Vitamin A": {},
+            "Vitamin C": {},
+            "Zinc": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {}
+          },
+          "Thickening and GI-Tolerance": {
+            "Added rice starch": {},
+            "Carob bean gum": {},
+            "Locust bean gum": {},
+            "Reduced lactose systems": {},
+            "Corn syrup / easy-digest carbohydrate": {}
+          }
+        },
+        "Stage 2": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "scGOS/lcFOS blends": {},
+            "FOS": {},
+            "Lactofidus-derived postbiotics": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "Multi-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "DHA": {},
+            "ARA": {},
+            "Beta-palmitate": {}
+          },
+          "Specialized Proteins": {
+            "Partially hydrolyzed whey protein": {},
+            "Easy-to-digest gentle protein": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Iron": {},
+            "Calcium": {},
+            "Vitamin D": {},
+            "Vitamin A": {},
+            "Vitamin C": {},
+            "Zinc": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {}
+          },
+          "Thickening and GI-Tolerance": {
+            "Added rice starch": {},
+            "Carob bean gum": {},
+            "Locust bean gum": {},
+            "Reduced lactose systems": {},
+            "Corn syrup / easy-digest carbohydrate": {}
+          }
         }
       },
       "Lactose-Free Specialized Formula": {
-        "By Protein System (Lactose-Free)": {
-          "Intact protein lactose-free systems": {},
-          "Hydrolysed protein lactose-free systems": {},
-          "Amino acid-based lactose-free systems": {}
+        "Stage 1": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "Selective prebiotic blends": {},
+            "Soy-derived nucleotides": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "5-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "DHA": {},
+            "ARA": {},
+            "Soy oil": {},
+            "High-oleic safflower oil": {},
+            "Coconut oil": {},
+            "Lutein": {},
+            "Vitamin E": {}
+          },
+          "Specialized Proteins": {
+            "Soy protein isolate": {},
+            "Plant-sourced protein systems": {},
+            "Milk protein isolate": {},
+            "Partially hydrolyzed whey protein": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Iron": {},
+            "Calcium": {},
+            "Vitamin D": {},
+            "Vitamin A": {},
+            "Vitamin C": {},
+            "Zinc": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {}
+          },
+          "Lactose-Replacement Carbohydrate": {
+            "Corn syrup solids": {},
+            "Corn syrup": {},
+            "Glucose syrup": {},
+            "Other non-lactose carbohydrate bases": {}
+          }
         },
-        "By Lipid System (Lactose-Free)": {
-          "DHA-fortified systems": {},
-          "DHA + ARA systems": {},
-          "Algal DHA systems": {},
-          "Digestibility-focused lipid blends": {}
-        },
-        "By Functional Ingredient Enrichment (Lactose-Free)": {
-          "Formula ingredients with probiotics": {},
-          "Formula ingredients with postbiotics": {},
-          "Formula ingredients with synbiotics": {},
-          "Formula ingredients with HMOs": {},
-          "Formula ingredients with prebiotics": {}
-        },
-        "By Carbohydrate Replacement System (Lactose-Free)": {
-          "Glucose polymer-based systems": {},
-          "Maltodextrin-based systems": {},
-          "Sucrose-containing systems": {},
-          "Other lactose-replacement carbohydrate systems": {}
+        "Stage 2": {
+          "Probiotics, Postbiotics, and Synbiotics": {
+            "GOS": {},
+            "FOS": {},
+            "Selective prebiotic blends": {},
+            "Soy-derived nucleotides": {}
+          },
+          "Human Milk Oligosaccharides (HMOs)": {
+            "2'-FL": {},
+            "5-HMO blends": {}
+          },
+          "Lipids and Functional Lipids": {
+            "DHA": {},
+            "ARA": {},
+            "Soy oil": {},
+            "High-oleic safflower oil": {},
+            "Coconut oil": {},
+            "Lutein": {},
+            "Vitamin E": {}
+          },
+          "Specialized Proteins": {
+            "Soy protein isolate": {},
+            "Plant-sourced protein systems": {},
+            "Milk protein isolate": {},
+            "Partially hydrolyzed whey protein": {}
+          },
+          "Clinical-Grade Vitamins, Minerals, and Micronutrients": {
+            "Iron": {},
+            "Calcium": {},
+            "Vitamin D": {},
+            "Vitamin A": {},
+            "Vitamin C": {},
+            "Zinc": {},
+            "Choline": {},
+            "Taurine": {},
+            "L-carnitine": {}
+          },
+          "Lactose-Replacement Carbohydrate": {
+            "Corn syrup solids": {},
+            "Corn syrup": {},
+            "Glucose syrup": {},
+            "Other non-lactose carbohydrate bases": {}
+          }
         }
       }
-    },
-    "By Ingredient Category": {
-      "Probiotics, Postbiotics, and Synbiotics": {},
-      "Human Milk Oligosaccharides (HMOs)": {},
-      "Lipids": {},
-      "Specialised Proteins": {},
-      "Prebiotics": {},
-      "Functional Lipids": {},
-      "Clinical-Grade Vitamins, Minerals, and Micronutrients": {}
     },
     "By Formulation Role": {
       "Growth and Development Support": {},
