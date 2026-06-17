@@ -128,8 +128,19 @@ export function MultiLineChart({ title, height = 400 }: MultiLineChartProps) {
       effectiveAggregationLevel
     })
 
-    return { data: prepared, series }
-  }, [data, filters])
+    const eurRate = (currency === 'EUR' && filters.dataType === 'value') ? 0.92 : 1
+    const convertedData = eurRate !== 1
+      ? prepared.map(row => {
+          const converted: any = { year: row.year }
+          Object.keys(row).forEach(key => {
+            if (key !== 'year') converted[key] = typeof row[key] === 'number' ? (row[key] as number) * eurRate : row[key]
+          })
+          return converted
+        })
+      : prepared
+
+    return { data: convertedData, series }
+  }, [data, filters, currency])
 
   if (!data || chartData.data.length === 0) {
     return (
@@ -144,15 +155,13 @@ export function MultiLineChart({ title, height = 400 }: MultiLineChartProps) {
     )
   }
 
-  const selectedCurrency = currency || data.metadata.currency || 'USD'
-  const isINR = selectedCurrency === 'INR'
-  const currencySymbol = isINR ? '₹' : '$'
-  const unitLabel = isINR ? '' : (data.metadata.value_unit || 'Million')
-  
+  const selectedCurrency = (currency as 'USD' | 'EUR') || 'USD'
+  const isEUR = selectedCurrency === 'EUR'
+  const currencyCode = isEUR ? 'EUR' : 'USD'
+  const unitLabel = data.metadata.value_unit || 'Million'
+
   const yAxisLabel = filters.dataType === 'value'
-    ? isINR 
-      ? `Market Value (${currencySymbol})`
-      : `Market Value (${selectedCurrency} ${unitLabel})`
+    ? `Market Value (${currencyCode} ${unitLabel})`
     : `Market Volume (${data.metadata.volume_unit})`
 
   // Matrix view should use heatmap instead
@@ -198,15 +207,13 @@ export function MultiLineChart({ title, height = 400 }: MultiLineChartProps) {
             content={({ active, payload, label }) => {
               if (active && payload && payload.length) {
                 const year = label
-                const selectedCurrency = currency || data.metadata.currency || 'USD'
-                const isINR = selectedCurrency === 'INR'
-                const currencySymbol = isINR ? '₹' : '$'
-                const unitText = isINR ? '' : (data.metadata.value_unit || 'Million')
-                
+                const selectedCurrency = (currency as 'USD' | 'EUR') || 'USD'
+                const isEUR = selectedCurrency === 'EUR'
+                const currencySymbol = isEUR ? '€' : '$'
+                const unitText = data.metadata.value_unit || 'Million'
+
                 const unit = filters.dataType === 'value'
-                  ? isINR 
-                    ? currencySymbol
-                    : `${selectedCurrency} ${unitText}`
+                  ? `${selectedCurrency} ${unitText}`
                   : data.metadata.volume_unit
                 
                 return (

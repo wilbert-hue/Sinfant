@@ -12,7 +12,7 @@ interface SelectedSegmentItem {
 }
 
 export function CompactFilterPanel() {
-  const { data, filters, updateFilters } = useDashboardStore()
+  const { data, filters, updateFilters, currency, setCurrency } = useDashboardStore()
   const [selectedSegmentType, setSelectedSegmentType] = useState<string>(
     filters.segmentType || (data?.dimensions?.segments ? Object.keys(data.dimensions.segments)[0] : 'By Technology')
   )
@@ -214,29 +214,29 @@ export function CompactFilterPanel() {
 
   return (
     <div className="bg-white rounded-lg shadow-sm p-3 space-y-2.5">
-      {/* Data Type */}
+      {/* Currency */}
       <div>
-        <label className="text-xs font-medium text-black">Data Type</label>
+        <label className="text-xs font-medium text-black">Currency</label>
         <div className="flex gap-1 mt-1">
           <button
-            onClick={() => updateFilters({ dataType: 'value' })}
+            onClick={() => setCurrency('USD')}
             className={`flex-1 px-2 py-1 text-xs rounded ${
-              filters.dataType === 'value'
+              currency === 'USD'
                 ? 'bg-blue-600 text-white'
                 : 'bg-gray-100 text-black hover:bg-gray-200'
             }`}
           >
-            Value
+            USD
           </button>
           <button
-            onClick={() => updateFilters({ dataType: 'volume' })}
+            onClick={() => setCurrency('EUR')}
             className={`flex-1 px-2 py-1 text-xs rounded ${
-              filters.dataType === 'volume'
+              currency === 'EUR'
                 ? 'bg-blue-600 text-white'
                 : 'bg-gray-100 text-black hover:bg-gray-200'
             }`}
           >
-            Volume
+            Euro
           </button>
         </div>
       </div>
